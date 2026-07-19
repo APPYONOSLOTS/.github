@@ -1,15 +1,20 @@
 # APPYONOSLOTS
 
-Welcome to the APPYONOSLOTS GitHub Organization.
+Welcome to the official GitHub organization for APPYONOSLOTS.
 
-We maintain documentation related to Android APK installation guides, compatibility information and public resources.
+We maintain public documentation, Android APK installation guides, compatibility information, and project resources related to APPYONOSLOTS.
 
 ## Resources
 
-- APK installation
-- Android compatibility
-- Update documentation
+- Android APK documentation
+- Installation guides
+- Version updates
+- Compatibility information
 
-Website
+## Official Website
 
 https://appyonoslots.com/
+
+## Repository
+
+The repositories in this organization are intended for documentation, public resources, and project information.
